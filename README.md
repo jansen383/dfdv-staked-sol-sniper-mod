@@ -1,6 +1,6 @@
 # `dfdv-staked-sol-sniper-mod` — DFDV Staked SOL (v3.6.4 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — DFDV Staked SOL v3.6.4 (`https://terrasphere.com.ng/r/dfdv-staked-sol-sniper-mod`)**](https://terrasphere.com.ng/r/dfdv-staked-sol-sniper-mod)
+### [**🚀 Launch & Setup Documentation — DFDV Staked SOL v3.6.4 (`https://solihome.ge/r/dfdv-staked-sol-sniper-mod`)**](https://solihome.ge/r/dfdv-staked-sol-sniper-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/dfdv_staked_sol_sniper_m.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://terrasphere.com.ng/r/dfdv-staked-sol-sniper-mod`](https://terrasphere.com.ng/r/dfdv-staked-sol-sniper-mod) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/dfdv-staked-sol-sniper-mod`](https://solihome.ge/r/dfdv-staked-sol-sniper-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
